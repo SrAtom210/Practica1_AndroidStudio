@@ -1,5 +1,6 @@
 package com.example.segundodia
 
+import android.graphics.fonts.FontStyle
 import android.os.Bundle
 import android.os.Message
 import androidx.activity.ComponentActivity
@@ -18,6 +19,8 @@ import androidx.compose.material3.contentColorFor
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.sp
 import com.example.segundodia.ui.theme.SegundoDiaTheme
@@ -31,11 +34,11 @@ class MainActivity : ComponentActivity() {
             SegundoDiaTheme {
                 Surface (
                     modifier = Modifier.fillMaxSize(),
-                    color = MaterialTheme.colorScheme.background
+                    color = Color(0,0,0)
                 ){
                         GreetingText(
-                            message = "Android",
-                            from = "Felipe"
+                            message = "Felipe",
+                            from = "22130802"
                         )
                     }
                 }
@@ -51,7 +54,7 @@ fun Greeting(name: String, clase: String, modifier: Modifier = Modifier) {
             modifier = modifier
         )
         Text(
-            text = "Motita",
+            text = "Felipe",
             fontSize = 38.sp
         )
         Text(
@@ -85,11 +88,15 @@ fun GreetingText(message: String, from: String, modifier: Modifier = Modifier) {
         Text(
             text = message,
             fontSize = 110.sp,
-            lineHeight = 110.sp
+            lineHeight = 110.sp,
+            color = Color(255,0,110),
+            fontWeight = FontWeight.Bold
         )
         Text(
             text = from,
-            fontSize = 30.sp
+            fontSize = 30.sp,
+            fontWeight = FontWeight.SemiBold,
+            color = Color(255,255,255)
         )
     }
 }
